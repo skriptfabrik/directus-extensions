@@ -183,7 +183,6 @@ settings:
 
 patchedDependencies:
   '@conventional-changelog/template': 4f1344dd9243991e972e9f483052281984a98b597be039fd407013f1c426b6a3
-  conventional-changelog-conventionalcommits: 7f4a13ed9034a39a8dc4d0bbcad813f6b23edf034ec561fffebaf3d22b232cbb
 
 importers:
 
@@ -209,7 +208,7 @@ importers:
         version: 6.0.3(@vue/compiler-sfc@3.5.46)(prettier@3.10.1)(supports-color@7.2.0)
       conventional-changelog-conventionalcommits:
         specifier: ^10.4.1
-        version: 10.4.1(patch_hash=7f4a13ed9034a39a8dc4d0bbcad813f6b23edf034ec561fffebaf3d22b232cbb)
+        version: 10.4.1
       eslint:
         specifier: ^9.39.2
         version: 9.39.5(jiti@2.7.0)(supports-color@7.2.0)
@@ -5547,7 +5546,7 @@ snapshots:
   '@commitlint/config-conventional@21.2.4':
     dependencies:
       '@commitlint/types': 21.2.3
-      conventional-changelog-conventionalcommits: 10.4.1(patch_hash=7f4a13ed9034a39a8dc4d0bbcad813f6b23edf034ec561fffebaf3d22b232cbb)
+      conventional-changelog-conventionalcommits: 10.4.1
 
   '@commitlint/config-validator@21.2.3':
     dependencies:
@@ -6735,7 +6734,7 @@ snapshots:
   '@semantic-release/commit-analyzer@14.0.0-beta.5(semantic-release@26.0.1(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
       conventional-changelog-angular: 9.4.0
-      conventional-changelog-conventionalcommits: 10.4.1(patch_hash=7f4a13ed9034a39a8dc4d0bbcad813f6b23edf034ec561fffebaf3d22b232cbb)
+      conventional-changelog-conventionalcommits: 10.4.1
       conventional-commits-filter: 6.0.1
       conventional-commits-parser: 7.1.3
       debug: 4.4.3(supports-color@7.2.0)
@@ -6833,7 +6832,7 @@ snapshots:
   '@semantic-release/release-notes-generator@15.0.0-beta.4(semantic-release@26.0.1(supports-color@7.2.0))(supports-color@7.2.0)':
     dependencies:
       conventional-changelog-angular: 9.4.0
-      conventional-changelog-conventionalcommits: 10.4.1(patch_hash=7f4a13ed9034a39a8dc4d0bbcad813f6b23edf034ec561fffebaf3d22b232cbb)
+      conventional-changelog-conventionalcommits: 10.4.1
       conventional-changelog-writer: 9.3.0
       conventional-commits-filter: 6.0.1
       conventional-commits-parser: 7.1.3
@@ -7685,7 +7684,7 @@ snapshots:
     dependencies:
       '@conventional-changelog/template': 1.4.0(patch_hash=4f1344dd9243991e972e9f483052281984a98b597be039fd407013f1c426b6a3)
 
-  conventional-changelog-conventionalcommits@10.4.1(patch_hash=7f4a13ed9034a39a8dc4d0bbcad813f6b23edf034ec561fffebaf3d22b232cbb):
+  conventional-changelog-conventionalcommits@10.4.1:
     dependencies:
       '@conventional-changelog/template': 1.4.0(patch_hash=4f1344dd9243991e972e9f483052281984a98b597be039fd407013f1c426b6a3)
 
