@@ -37,8 +37,6 @@ export default {
         preset: 'conventionalcommits',
         presetConfig: {
           issuePrefixes: ['#'],
-          issueUrlFormat:
-            'https://github.com/skriptfabrik/directus-extensions/issues/{{id}}',
           scope: [packageBasename],
           types: [
             {
