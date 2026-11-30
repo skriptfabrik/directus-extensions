@@ -34,7 +34,7 @@
     "validate": "directus-extension validate"
   },
   "devDependencies": {
-    "@directus/extensions-sdk": "18.1.1",
+    "@directus/extensions-sdk": "18.1.2",
     "@directus/types": "^18.1.0",
     "typescript": "^6.0.3",
     "vue": "^3.5.45"
