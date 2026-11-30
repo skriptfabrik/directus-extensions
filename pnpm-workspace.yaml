@@ -11,4 +11,3 @@ updateNotifier: false
 
 patchedDependencies:
   '@conventional-changelog/template': patches/@conventional-changelog__template.patch
-  conventional-changelog-conventionalcommits: patches/conventional-changelog-conventionalcommits.patch
