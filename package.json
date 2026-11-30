@@ -2,7 +2,7 @@
   "name": "@skriptfabrik/directus-extensions",
   "version": "0.0.0",
   "private": true,
-  "packageManager": "pnpm@12.21.0",
+  "packageManager": "pnpm@12.23.0",
   "description": "Extensions for Directus",
   "keywords": [
     "directus",
