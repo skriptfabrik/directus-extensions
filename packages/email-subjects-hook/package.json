@@ -1,5 +1,5 @@
 {
-  "name": "@skriptfabrik/email-subjects",
+  "name": "@skriptfabrik/email-subjects-hook",
   "type": "module",
   "version": "1.0.0",
   "description": "Translates the subjects of Directus system emails using translation keys configurable via environment variables.",
@@ -8,7 +8,7 @@
     "email": "info@skriptfabrik.com"
   },
   "license": "MIT",
-  "homepage": "https://github.com/skriptfabrik/directus-extensions/blob/main/packages/email-subjects",
+  "homepage": "https://github.com/skriptfabrik/directus-extensions/blob/main/packages/email-subjects-hook",
   "repository": "skriptfabrik/directus-extensions.git",
   "bugs": "https://github.com/skriptfabrik/directus-extensions/issues",
   "keywords": [
