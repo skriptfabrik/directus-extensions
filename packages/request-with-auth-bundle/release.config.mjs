@@ -42,52 +42,48 @@ export default {
             {
               type: 'breaking',
               section: '💥 Breaking Changes',
-              hidden: false,
             },
             {
               type: 'ci',
               section: '👷 Continuous Integration',
-              hidden: true,
+              effect: 'hidden',
             },
             {
               type: 'feat',
               section: '✨ New Features',
-              hidden: false,
             },
             {
               type: 'fix',
               section: '🐛 Bug Fixes',
-              hidden: false,
             },
             {
               type: 'chore',
               section: '🔨 Maintenance and Housekeeping',
-              hidden: true,
+              effect: 'hidden',
             },
             {
               type: 'docs',
               section: '📝 Documentation Changes',
-              hidden: true,
+              effect: 'hidden',
             },
             {
               type: 'refactor',
               section: '♻️ Refactorings',
-              hidden: true,
+              effect: 'hidden',
             },
             {
               type: 'perf',
               section: '🚀 Performance Improvements',
-              hidden: false,
             },
             {
               type: 'style',
               section: '🎨 Improvements to Structure and Style',
-              hidden: true,
+              effect: 'hidden',
             },
             {
               type: 'test',
               section: '✅ Changes to Test Assets',
-              hidden: true,
+              effect: 'hidden',
             },
           ],
         },
