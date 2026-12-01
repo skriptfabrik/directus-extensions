@@ -131,7 +131,7 @@ onMounted(fetchSecrets);
 			</template>
 
 			<template #actions>
-				<VButton v-tooltip.bottom="'save'" icon rounded @click="saveAppSecret">
+				<VButton v-tooltip.bottom="'save'" icon @click="saveAppSecret">
 					<VIcon name="check" />
 				</VButton>
 			</template>
