@@ -14,7 +14,7 @@ extensions directory mounted in your project. Follow the guide for
 This is a mono repository with many different Directus extensions. Please take a closer look at the detailed
 instructions for each individual extension:
 
-- [Directus Email Subjects](packages/email-subjects/README.md)
+- [Directus Email Subjects Hook](packages/email-subjects-hook/README.md)
 - [Directus Global Variable Panel with Button](packages/variable-with-button-panel/README.md)
 - [Directus Request with Auth Bundle](packages/request-with-auth-bundle/README.md)
 

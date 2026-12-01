@@ -237,7 +237,7 @@ importers:
         specifier: ^2.11.8
         version: 2.11.13
 
-  packages/email-subjects:
+  packages/email-subjects-hook:
     devDependencies:
       '@directus/extensions-sdk':
         specifier: 18.1.2

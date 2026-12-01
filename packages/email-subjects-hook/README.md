@@ -1,4 +1,4 @@
-# Directus Email Subjects
+# Directus Email Subjects Hook
 
 Translates the subjects of Directus emails using translation keys that can be configured via environment variables.
 
