@@ -12,6 +12,9 @@
     "link": {
       "inputs": ["dist/**"]
     },
+    "test": {
+      "inputs": ["**/*.{js,ts}"]
+    },
     "validate": {
       "inputs": ["**/*.{js,ts}"]
     }
