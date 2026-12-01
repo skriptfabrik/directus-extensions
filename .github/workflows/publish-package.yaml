@@ -8,6 +8,7 @@ on:
         description: Directus extension package to publish
         required: true
         options:
+          - email-subjects
           - request-with-auth-bundle
           - variable-with-button-panel
 
