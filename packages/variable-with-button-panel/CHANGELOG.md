@@ -1,5 +1,12 @@
 # Changelog
 
+## [variable-with-button-panel-1.0.3](https://github.com/skriptfabrik/directus-extensions/compare/variable-with-button-panel-1.0.2...variable-with-button-panel-1.0.3) (2026-12-01)
+
+### 🐛 Bug Fixes
+
+- declare compatibility with directus 12 ([#227](https://github.com/skriptfabrik/directus-extensions/issues/227)) ([e99c572](https://github.com/skriptfabrik/directus-extensions/commit/e99c57296a310fc3bf68005976b705f1749f9e03))
+- replace deprecated syncpack fix-mismatches with syncpack fix cmd, add version field ([53d3286](https://github.com/skriptfabrik/directus-extensions/commit/53d32865eec0375c4f21ac74149c0ca0de2ee3e7)), references [#1](https://github.com/skriptfabrik/directus-extensions/issues/1)
+
 ## [variable-with-button-panel-1.0.2](https://github.com/skriptfabrik/directus-extensions/compare/variable-with-button-panel-1.0.1...variable-with-button-panel-1.0.2) (2026-02-06)
 
 ### 🐛 Bug Fixes
