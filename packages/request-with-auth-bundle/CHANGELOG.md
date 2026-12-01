@@ -1,5 +1,11 @@
 # Changelog
 
+## [request-with-auth-bundle-1.1.1](https://github.com/skriptfabrik/directus-extensions/compare/request-with-auth-bundle-1.1.0...request-with-auth-bundle-1.1.1) (2026-12-01)
+
+### 🐛 Bug Fixes
+
+- declare compatibility with directus 12 ([#227](https://github.com/skriptfabrik/directus-extensions/issues/227)) ([45fe1db](https://github.com/skriptfabrik/directus-extensions/commit/45fe1dbf0fc02981f6793f43e6766becee3f4987))
+
 ## [request-with-auth-bundle-1.1.0](https://github.com/skriptfabrik/directus-extensions/compare/request-with-auth-bundle-1.0.0...request-with-auth-bundle-1.1.0) (2026-09-09)
 
 ### ✨ New Features
