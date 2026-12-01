@@ -1,6 +1,6 @@
 import type { AppSecretPayload } from '../types';
 import { defineHook } from '@directus/extensions-sdk';
-import { AppSecretsCollection } from './AppSecretsCollection';
+import { AppSecretsCollection } from './app-secrets-collection';
 
 export default defineHook(({ filter, action }, context) => {
   const { services, getSchema, logger } = context;

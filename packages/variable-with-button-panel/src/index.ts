@@ -1,7 +1,7 @@
 import { definePanel } from '@directus/extensions-sdk';
 import PanelComponent from './panel.vue';
-import previewSvg from './previewSvg';
-import { getDefaultInterfaceForType } from './utils/getDefaultInterfaceForType';
+import previewSvg from './preview-svg';
+import { getDefaultInterfaceForType } from './utils/get-default-interface-for-type';
 
 export default definePanel({
   id: 'variable-with-button',

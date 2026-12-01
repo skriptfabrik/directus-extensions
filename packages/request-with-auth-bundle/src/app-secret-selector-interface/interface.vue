@@ -2,7 +2,7 @@
 import type { AppSecret, AppSecretPayload } from '../types';
 import { useApi } from '@directus/extensions-sdk';
 import { computed, onMounted, ref } from 'vue';
-import CredentialForm from './components/CredentialForm.vue';
+import CredentialForm from './components/credential-form.vue';
 
 const props = defineProps<{ value: number | null; disabled?: boolean }>();
 const emit = defineEmits<{ input: [number | null] }>();
