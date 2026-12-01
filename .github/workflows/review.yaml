@@ -173,3 +173,6 @@ jobs:
 
       - name: 🔍 Validate packages affected by changes against requirements
         run: pnpm -s run validate --affected
+
+      - name: ✅ Run tests of packages affected by changes
+        run: pnpm -s run test --affected
