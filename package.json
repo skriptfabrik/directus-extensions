@@ -26,6 +26,7 @@
     "lint:markdown": "markdownlint-cli2",
     "lint:style": "prettier --check .",
     "lint:versions": "syncpack lint",
+    "test": "turbo test",
     "validate": "turbo validate"
   },
   "devDependencies": {
