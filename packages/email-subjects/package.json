@@ -25,12 +25,14 @@
     "dev": "directus-extension build -w --no-minify",
     "link": "directus-extension link",
     "release": "semantic-release",
+    "test": "vitest run",
     "validate": "directus-extension validate"
   },
   "devDependencies": {
     "@directus/extensions-sdk": "18.1.2",
     "@types/node": "^24.19.2",
-    "typescript": "^6.0.3"
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
   },
   "directus:extension": {
     "type": "hook",
