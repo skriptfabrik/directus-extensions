@@ -19,6 +19,13 @@ export default [
     },
   },
   {
+    // Align with the file naming convention of Directus
+    files: ['packages/*/src/**/*.{js,ts,vue}'],
+    rules: {
+      'unicorn/filename-case': ['error', { case: 'kebabCase' }],
+    },
+  },
+  {
     ignores: ['**/CHANGELOG.md', '**/shims.d.ts'],
   },
 ];
