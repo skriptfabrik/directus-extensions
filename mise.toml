@@ -8,7 +8,7 @@ _.path = ["{{config_root}}/node_modules/.bin"]
 PNPM_CONFIG_STORE_DIR = "~/.local/share/pnpm/store"
 
 [tools]
-gh = "2.106.0"
+gh = "2.106.1"
 
 [tasks.install]
 description = "Install dependencies"
