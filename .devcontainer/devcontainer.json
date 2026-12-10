@@ -2,7 +2,7 @@
   "$schema": "https://raw.githubusercontent.com/devcontainers/spec/refs/heads/main/schemas/devContainer.base.schema.json",
   "name": "directus-extensions",
   "image": "mcr.microsoft.com/vscode/devcontainers/base:ubuntu26.04",
-  "runArgs": ["--name", "directus-extensions"],
+  "runArgs": ["--name", "directus-extensions-${devcontainerId}"],
   "features": {
     "ghcr.io/devcontainers/features/docker-in-docker:4": {
       "moby": false,
