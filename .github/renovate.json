@@ -8,6 +8,7 @@
     ":semanticPrefixChore",
     ":semanticCommitScopeDisabled"
   ],
+  "commitMessageSuffix": "(#280)",
   "labels": ["dependencies"],
   "timezone": "Europe/Berlin",
   "enabledManagers": [
@@ -87,19 +88,31 @@
       "schedule": ["* * * * 1"]
     },
     {
-      "description": "Lock file maintenance runs early on Mondays without a release age",
-      "matchUpdateTypes": ["lockFileMaintenance"],
-      "minimumReleaseAge": null,
-      "schedule": ["* 0-3 * * 1"]
-    },
-    {
       "description": "Commitlint dependencies are grouped together",
       "matchManagers": ["npm"],
       "matchPackageNames": ["@commitlint/*"],
       "groupName": "commitlint"
     },
     {
-      "description": "Node.js major updates are disabled",
+      "description": "Refresh the mise lockfile when devEngines.runtime bumps Node.js",
+      "matchManagers": ["npm"],
+      "matchPackageNames": ["node"],
+      "postUpgradeTasks": {
+        "commands": ["mise lock node"],
+        "fileFilters": ["mise.lock"]
+      }
+    },
+    {
+      "description": "Refresh the mise lockfile when packageManager bumps pnpm",
+      "matchManagers": ["npm"],
+      "matchPackageNames": ["pnpm"],
+      "postUpgradeTasks": {
+        "commands": ["mise lock pnpm"],
+        "fileFilters": ["mise.lock"]
+      }
+    },
+    {
+      "description": "@types/node major updates are disabled",
       "matchManagers": ["npm"],
       "matchPackageNames": ["@types/node"],
       "matchUpdateTypes": ["major"],
@@ -110,6 +123,12 @@
       "matchManagers": ["npm"],
       "matchPackageNames": ["typescript"],
       "allowedVersions": "<7"
+    },
+    {
+      "description": "Lock file maintenance runs early on Mondays without a release age",
+      "matchUpdateTypes": ["lockFileMaintenance"],
+      "minimumReleaseAge": null,
+      "schedule": ["* 0-3 * * 1"]
     }
   ]
 }
