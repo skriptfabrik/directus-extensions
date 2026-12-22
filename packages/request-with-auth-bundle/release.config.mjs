@@ -114,6 +114,8 @@ export default {
       {
         /* eslint-disable no-template-curly-in-string */
         prepareCmd: [
+          // format the changelog to match the project style (e.g. '-' instead of '*' list bullets)
+          'prettier --write --ignore-path= CHANGELOG.md',
           'git add --force --ignore-errors package.json CHANGELOG.md',
           'git commit -m "chore(release): ${nextRelease.gitTag}"',
           'git push --tags origin HEAD:${branch.name}',

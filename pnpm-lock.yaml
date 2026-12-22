@@ -181,9 +181,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-patchedDependencies:
-  '@conventional-changelog/template': 4f1344dd9243991e972e9f483052281984a98b597be039fd407013f1c426b6a3
-
 importers:
 
   .:
@@ -5725,7 +5722,7 @@ snapshots:
       conventional-commits-filter: 6.0.1
       conventional-commits-parser: 7.1.6
 
-  '@conventional-changelog/template@1.4.2(patch_hash=4f1344dd9243991e972e9f483052281984a98b597be039fd407013f1c426b6a3)': {}
+  '@conventional-changelog/template@1.4.2': {}
 
   '@directus/ai@1.5.0': {}
 
@@ -7878,15 +7875,15 @@ snapshots:
 
   conventional-changelog-angular@9.4.2:
     dependencies:
-      '@conventional-changelog/template': 1.4.2(patch_hash=4f1344dd9243991e972e9f483052281984a98b597be039fd407013f1c426b6a3)
+      '@conventional-changelog/template': 1.4.2
 
   conventional-changelog-conventionalcommits@10.4.3:
     dependencies:
-      '@conventional-changelog/template': 1.4.2(patch_hash=4f1344dd9243991e972e9f483052281984a98b597be039fd407013f1c426b6a3)
+      '@conventional-changelog/template': 1.4.2
 
   conventional-changelog-writer@9.3.0:
     dependencies:
-      '@conventional-changelog/template': 1.4.2(patch_hash=4f1344dd9243991e972e9f483052281984a98b597be039fd407013f1c426b6a3)
+      '@conventional-changelog/template': 1.4.2
       '@simple-libs/stream-utils': 2.0.1
       argue-cli: 3.2.1
       conventional-commits-filter: 6.0.1
